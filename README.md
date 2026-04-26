@@ -10,7 +10,7 @@ Official SDK repository: https://github.com/MorseMicro/mm-iot-sdk
 - `ping/` - ping test project
 - `udp_iperf/` - UDP iPerf test project
 - `Setup Guide/` - Wi-Fi HaLow router/web setup guide
-- `mm data analysis/` - Jupyter notebooks and collected CSVs for data rate, power, and penetration analysis
+- `mm data analysis/` - Jupyter notebooks for data rate, power, and penetration analysis
 
 ## SDK + Board Setup
 
@@ -55,7 +55,7 @@ pio run -e mm-mm8108-ekh05
 pio run -e mm-mm8108-ekh05 -t upload
 ```
 
-In the PlatformIO UI: status bar **Build** (✓), then **Upload** (→). Or use **Upload and Monitor** to flash and open the serial monitor in one step.
+In the PlatformIO UI: status bar **Build**, then **Upload**. Or use **Upload and Monitor** to flash and open the serial monitor in one step.
 
 ### If You Changed Both Code and Config
 
