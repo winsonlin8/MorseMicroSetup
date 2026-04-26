@@ -1,0 +1,19 @@
+# MM-IoT SDK (large, download separately from https://github.com/MorseMicro/mm-iot-sdk)
+mm-iot-sdk-mm8108/
+
+# Python virtual environment
+mm data analysis/.venv/
+
+# Data CSV files (too large for GitHub — store separately)
+mm data analysis/data_rate/
+mm data analysis/halow and mcu data/
+mm data analysis/penetration/
+mm data analysis/power/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
