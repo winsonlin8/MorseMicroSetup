@@ -1,6 +1,9 @@
 # MM-IoT SDK (large, download separately from https://github.com/MorseMicro/mm-iot-sdk)
 mm-iot-sdk-mm8108/
 
+# Claude Code internal files
+.claude/
+
 # Python virtual environment
 mm data analysis/.venv/
 
